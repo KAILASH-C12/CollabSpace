@@ -1,0 +1,29 @@
+{
+  "name": "collabspace-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --watch src --ignore src/uploads/** --ignore node_modules/** --ext js,mjs,json src/server.js",
+    "start": "node src/server.js",
+    "check": "node scripts/check-syntax.js",
+    "test": "node --test",
+    "verify-db": "node scripts/verify-database.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.12.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "socket.io": "^4.8.1",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.11"
+  }
+}

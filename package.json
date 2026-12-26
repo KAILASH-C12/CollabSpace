@@ -1,0 +1,15 @@
+{
+  "name": "collabspace",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n server,client -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client && npm run check --prefix server",
+    "start": "npm run start --prefix server",
+    "test": "npm test --prefix server",
+    "verify-db": "npm run verify-db --prefix server",
+    "install:all": "npm install --prefix server && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
