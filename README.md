@@ -1,6 +1,6 @@
-# CollabSpace
+# HangClub
 
-CollabSpace is a real-time team collaboration app for workspace conversations, file sharing, and voice calls. It combines a React chat client with a JWT-protected Express and Socket.IO server, MongoDB persistence, and optional private Cloudinary media storage.
+HangClub is a real-time team collaboration app for workspace conversations, file sharing, and voice calls. It combines a React chat client with a JWT-protected Express and Socket.IO server, MongoDB persistence, and optional private Cloudinary media storage. The public source repository retains its original CollabSpace URL.
 
 **Public repository:** [github.com/KAILASH-C12/CollabSpace](https://github.com/KAILASH-C12/CollabSpace)  
 **Live demo:** Not deployed yet. Deployment instructions are below.
@@ -23,11 +23,12 @@ CollabSpace is a real-time team collaboration app for workspace conversations, f
 
 The screenshot shows the message composer and attachment picker in the running application:
 
-![CollabSpace attachment picker](screenshots/attachment-picker.png)
+![HangClub attachment picker](screenshots/attachment-picker.png)
 
 ## Technology
 
 - **Client:** React, Vite, React Router, Axios, Zustand, Socket.IO Client
+- **Typography:** Manrope, served by Google Fonts with local system-font fallbacks
 - **Server:** Node.js, Express, Mongoose, Socket.IO
 - **Database:** MongoDB Atlas or a local MongoDB deployment
 - **Media:** Cloudinary (optional in development; recommended for production)

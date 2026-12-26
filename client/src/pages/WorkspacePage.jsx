@@ -4,6 +4,7 @@ import { useWorkspaceStore } from "../store/workspaceStore";
 import { useChatStore } from "../store/chatStore";
 import { api } from "../services/api";
 import { ProtectedAttachment } from "../components/ProtectedAttachment";
+import { BrandLogo } from "../components/BrandLogo";
 import { Icon } from "../components/Icon";
 import { emojiCategories } from "../utils/emojiCatalog";
 import { UserAvatar } from "../components/UserAvatar";
@@ -591,12 +592,7 @@ export function WorkspacePage() {
     <main className={`collaboration-shell ${workspace ? "has-workspace" : ""}`}>
       <aside className={`workspace-sidebar ${mobileNav ? "sidebar-open" : ""}`}>
         <header className="sidebar-brand">
-          <div className="brand-lockup">
-            <span className="brand-mark" aria-hidden="true">
-              <span /><span /><span />
-            </span>
-            <strong>CollabSpace</strong>
-          </div>
+          <BrandLogo className="brand-lockup" />
           <button
             type="button"
             className="sidebar-close"

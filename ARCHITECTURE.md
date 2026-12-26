@@ -1,4 +1,4 @@
-# CollabSpace Architecture
+# HangClub Architecture
 
 ## Runtime
 

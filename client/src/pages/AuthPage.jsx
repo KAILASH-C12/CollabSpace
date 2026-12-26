@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { AuthBrand } from "../components/AuthBrand";
+import { BrandLogo } from "../components/BrandLogo";
 import { useAuthStore } from "../store/authStore";
 
 export function AuthPage() {
@@ -44,8 +44,8 @@ export function AuthPage() {
 
   return (
     <main className="auth-layout">
-      <section className="auth-visual" aria-label="CollabSpace introduction">
-        <AuthBrand />
+      <section className="auth-visual" aria-label="HangClub introduction">
+        <BrandLogo className="auth-brand" />
         <div className="auth-visual-copy">
           <p className="auth-kicker">One shared space</p>
           <h1>Where teams do their best work together.</h1>
@@ -64,14 +64,14 @@ export function AuthPage() {
 
       <section className="auth-panel">
         <div className="auth-mobile-brand">
-          <AuthBrand />
+          <BrandLogo className="auth-brand" />
         </div>
         <form className="auth-card" onSubmit={submit}>
           <div className="auth-heading">
             <p className="auth-kicker">
               {isRegister ? "Create your account" : "Welcome back"}
             </p>
-            <h2>{isRegister ? "Join CollabSpace" : "Sign in to your workspace"}</h2>
+            <h2>{isRegister ? "Join HangClub" : "Sign in to your workspace"}</h2>
           </div>
 
           {error && (
@@ -150,7 +150,7 @@ export function AuthPage() {
           </button>
 
           <p className="auth-switch">
-            {isRegister ? "Already have an account?" : "New to CollabSpace?"}{" "}
+            {isRegister ? "Already have an account?" : "New to HangClub?"}{" "}
             <Link to={isRegister ? "/login" : "/register"}>
               {isRegister ? "Sign in" : "Create an account"}
             </Link>
