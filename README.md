@@ -19,11 +19,14 @@ HangClub is a real-time team collaboration app for workspace conversations, file
 - Responsive desktop and mobile layouts
 - Optional Cloudinary storage for private production media; local disk storage for development
 
-## Screenshot
+## Demo walkthrough
 
-The screenshot shows the message composer and attachment picker in the running application:
+There is no hosted demo yet. To see the main collaboration flow locally:
 
-![HangClub attachment picker](screenshots/attachment-picker.png)
+1. Start the app and register two accounts.
+2. Create a workspace and channel, then share the workspace invite with the second account.
+3. Sign in as both users to demonstrate live messages, typing/presence, and message edits.
+4. Try a file or voice-note attachment and start a one-to-one voice call.
 
 ## Technology
 
@@ -65,7 +68,6 @@ server/
   src/sockets/       Authenticated real-time events and call signaling
   src/services/      Media storage and shared server logic
   test/              Server tests
-screenshots/         Application screenshots
 ```
 
 ### Database design
@@ -106,9 +108,11 @@ Socket connections authenticate with a JWT, and channel joins and message operat
 
 ### 1. Install dependencies
 
-From the repository root:
+Clone the public source repository, then install dependencies from its root:
 
 ```powershell
+git clone https://github.com/KAILASH-C12/CollabSpace.git
+Set-Location CollabSpace
 npm install
 npm run install:all
 ```
