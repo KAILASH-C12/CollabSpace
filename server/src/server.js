@@ -37,11 +37,11 @@ async function start() {
 
   await connectDatabase(env.mongoUri);
   httpServer.listen(env.port, "0.0.0.0", () => {
-    console.log(`CollabSpace server listening on 0.0.0.0:${env.port}`);
+    console.log(`HangClub server listening on 0.0.0.0:${env.port}`);
   });
 }
 
 start().catch((error) => {
-  console.error("Unable to start CollabSpace:", error.message);
+  console.error("Unable to start HangClub:", error.message);
   process.exit(1);
 });

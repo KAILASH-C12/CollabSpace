@@ -7,10 +7,11 @@
   --cs-line: #e3edf5;
   --cs-surface: #ffffff;
   --cs-canvas: #f5f8fc;
-  --cs-blue: #2e638d;
-  --cs-blue-soft: #edf5fb;
-  --cs-panel-shadow: 0 14px 34px rgba(27, 59, 86, 0.07), 0 1px 3px rgba(27, 59, 86, 0.05);
-  --cs-float-shadow: 0 24px 60px rgba(27, 59, 86, 0.15), 0 4px 12px rgba(27, 59, 86, 0.07);
+  --cs-blue: #5369d8;
+  --cs-purple: #7650d1;
+  --cs-blue-soft: #f1f1ff;
+  --cs-panel-shadow: 0 14px 34px rgba(48, 55, 116, 0.075), 0 1px 3px rgba(27, 47, 86, 0.05);
+  --cs-float-shadow: 0 24px 60px rgba(42, 45, 104, 0.16), 0 4px 12px rgba(35, 54, 103, 0.075);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -87,8 +88,8 @@ button, a {
   flex: 0 0 36px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 11px;
-  background: linear-gradient(145deg, #9b78ec, #6343c5);
-  box-shadow: 0 7px 18px rgba(91, 61, 174, 0.28), inset 0 1px rgba(255, 255, 255, 0.3);
+  background: linear-gradient(145deg, #6279e8, #8051d2);
+  box-shadow: 0 7px 18px rgba(88, 83, 195, 0.3), inset 0 1px rgba(255, 255, 255, 0.3);
 }
 
 .brand-mark svg {
@@ -108,8 +109,8 @@ button, a {
 }
 
 .brand-wordmark-accent {
-  color: #a17bea;
-  background: linear-gradient(115deg, #c3a8ff, #9b75ef 58%, #7952d0);
+  color: #8b64df;
+  background: linear-gradient(115deg, #7182ec, #9b68e2 58%, #7449c8);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -1723,7 +1724,7 @@ button, a {
   color: #fecaca;
 }
 
-/* White-first surfaces with a restrained deep-blue gradient accent */
+/* White-first surfaces with restrained blue-violet accents */
 html,
 body {
   background: #f4f8fc;
@@ -1735,15 +1736,15 @@ body {
 .collaboration-shell {
   color: #14243a;
   background:
-    radial-gradient(ellipse at 80% 0%, rgba(159, 203, 236, 0.28), transparent 28%),
-    linear-gradient(135deg, #f7fbff 0%, #edf5fc 58%, #dfeaf6 100%);
+    radial-gradient(ellipse at 80% 0%, rgba(133, 124, 225, 0.16), transparent 28%),
+    linear-gradient(135deg, #fbfcff 0%, #f3f5ff 58%, #ebeafd 100%);
 }
 
 .auth-visual {
   color: #f8fbff;
   background:
-    linear-gradient(155deg, rgba(255, 255, 255, 0.18), transparent 42%),
-    linear-gradient(145deg, #10223b 0%, #183b62 56%, #7faed3 145%);
+    radial-gradient(circle at 88% 8%, rgba(156, 131, 241, 0.28), transparent 34%),
+    linear-gradient(145deg, #17264e 0%, #344f9a 58%, #704fc4 145%);
   border-color: rgba(255, 255, 255, 0.14);
 }
 
@@ -1768,7 +1769,7 @@ body {
 
 .auth-heading .auth-kicker,
 .auth-kicker {
-  color: #477ca8;
+  color: #6758c5;
 }
 
 .auth-mobile-brand .auth-brand {
@@ -1793,8 +1794,8 @@ body {
 
 .field input:focus {
   background: #fff;
-  border-color: #84b7df;
-  box-shadow: 0 0 0 3px rgba(84, 145, 192, 0.14);
+  border-color: #9a8de0;
+  box-shadow: 0 0 0 3px rgba(106, 94, 205, 0.14);
 }
 
 .password-toggle {
@@ -1811,19 +1812,19 @@ body {
 }
 
 .auth-switch a {
-  color: #285d8d;
+  color: #5d58bd;
 }
 
 .primary-button {
   color: #fff;
-  background: linear-gradient(110deg, #10223b 0%, #1d4b77 68%, #6ca4d1 150%);
-  box-shadow: 0 10px 24px rgba(17, 47, 78, 0.15);
+  background: linear-gradient(110deg, #4865d2 0%, #5d59cb 56%, #8051d1 100%);
+  box-shadow: 0 10px 24px rgba(80, 77, 180, 0.2);
 }
 
 .primary-button:hover:not(:disabled) {
   color: #fff;
-  background: linear-gradient(110deg, #18385d 0%, #2c669b 68%, #84b8dd 150%);
-  box-shadow: 0 14px 28px rgba(17, 47, 78, 0.20);
+  background: linear-gradient(110deg, #3e5bc8 0%, #554dc1 56%, #7547c5 100%);
+  box-shadow: 0 14px 28px rgba(80, 77, 180, 0.26);
 }
 
 .collaboration-shell {
@@ -3879,8 +3880,9 @@ body {
 
 .collaboration-shell {
   background:
-    radial-gradient(ellipse at 52% -20%, rgba(198, 222, 241, 0.48), transparent 44%),
-    linear-gradient(145deg, #f6f9fc, #eff4f9);
+    radial-gradient(ellipse at 18% -18%, rgba(208, 204, 250, 0.42), transparent 38%),
+    radial-gradient(ellipse at 78% -20%, rgba(199, 218, 250, 0.48), transparent 42%),
+    linear-gradient(145deg, #f8f9ff, #f0f4fc);
 }
 
 .workspace-sidebar,
@@ -3906,9 +3908,9 @@ body {
 
 .sidebar-brand {
   background:
-    radial-gradient(circle at 92% 8%, rgba(180, 216, 241, 0.28), transparent 34%),
-    linear-gradient(120deg, #122942 0%, #214b70 72%, #315f84 100%);
-  box-shadow: 0 8px 22px rgba(16, 43, 68, 0.16);
+    radial-gradient(circle at 92% 8%, rgba(178, 159, 255, 0.3), transparent 34%),
+    linear-gradient(120deg, #18284f 0%, #3c4d9a 56%, #704fc4 100%);
+  box-shadow: 0 8px 22px rgba(49, 48, 119, 0.2);
 }
 
 .workspace-selector,
@@ -3924,8 +3926,13 @@ body {
 
 .channel-link.active {
   border-color: var(--cs-line);
-  background: linear-gradient(110deg, var(--cs-blue-soft), #eaf3f9);
-  box-shadow: inset 3px 0 var(--cs-blue), 0 3px 10px rgba(30, 69, 101, 0.055);
+  background: linear-gradient(110deg, #f1f0ff, #edf3ff);
+  box-shadow: inset 3px 0 var(--cs-purple), 0 3px 10px rgba(71, 71, 151, 0.075);
+}
+
+.channel-link.active,
+.channel-link.active span {
+  color: #5d58bd;
 }
 
 .directory-header {
@@ -3938,8 +3945,8 @@ body {
 }
 
 .directory-search:focus-within {
-  border-color: #a9c6dc;
-  box-shadow: 0 0 0 3px rgba(67, 126, 170, 0.11), 0 3px 10px rgba(26, 55, 80, 0.05);
+  border-color: #b8b1eb;
+  box-shadow: 0 0 0 3px rgba(106, 94, 205, 0.11), 0 3px 10px rgba(26, 55, 80, 0.05);
 }
 
 .directory-channel {
@@ -3954,9 +3961,9 @@ body {
 }
 
 .directory-channel.active {
-  border-color: #dbe8f2;
-  background: linear-gradient(135deg, var(--cs-blue-soft), #eaf3f9);
-  box-shadow: inset 3px 0 #4a7ea5, 0 5px 14px rgba(30, 64, 92, 0.065);
+  border-color: #e1ddf5;
+  background: linear-gradient(135deg, #f2f0ff, #edf3ff);
+  box-shadow: inset 3px 0 var(--cs-purple), 0 5px 14px rgba(57, 57, 133, 0.075);
 }
 
 .conversation-area {
@@ -3980,8 +3987,9 @@ body {
 
 .conversation-content {
   background:
-    radial-gradient(ellipse at 50% 0%, rgba(225, 239, 249, 0.6), transparent 46%),
-    linear-gradient(180deg, #f8fbfe 0%, #fff 34%, #f9fbfd 100%);
+    radial-gradient(ellipse at 25% 0%, rgba(231, 225, 255, 0.52), transparent 42%),
+    radial-gradient(ellipse at 78% 0%, rgba(224, 235, 255, 0.52), transparent 48%),
+    linear-gradient(180deg, #fafaff 0%, #fff 34%, #fafbff 100%);
 }
 
 .message-list {
@@ -4035,10 +4043,10 @@ body {
 }
 
 .own-message .message-body p {
-  border-color: #dce9f3;
-  background: linear-gradient(140deg, #f2f8fc, #eaf3f9);
-  box-shadow: 0 4px 11px rgba(43, 91, 128, 0.08), inset 0 1px rgba(255, 255, 255, 0.9);
-  color: #1d3f5e;
+  border-color: #e3def8;
+  background: linear-gradient(140deg, #f4f2ff, #edf3ff);
+  box-shadow: 0 4px 11px rgba(85, 75, 164, 0.09), inset 0 1px rgba(255, 255, 255, 0.9);
+  color: #34426f;
 }
 
 .message-actions {
@@ -4062,8 +4070,8 @@ body {
 }
 
 .message-composer form:focus-within {
-  border-color: #a9c7dd;
-  box-shadow: 0 0 0 3px rgba(67, 126, 170, 0.1), 0 12px 28px rgba(26, 55, 80, 0.09);
+  border-color: #b7b0e9;
+  box-shadow: 0 0 0 3px rgba(106, 94, 205, 0.11), 0 12px 28px rgba(48, 50, 119, 0.1);
 }
 
 .message-composer textarea {
@@ -4072,13 +4080,13 @@ body {
 
 .message-composer form > button[type="submit"] {
   border-radius: 10px;
-  background: linear-gradient(145deg, #183955, #396f98);
-  box-shadow: 0 5px 12px rgba(29, 72, 107, 0.22), inset 0 1px rgba(255, 255, 255, 0.2);
+  background: linear-gradient(145deg, #4e69d4, #7650cf);
+  box-shadow: 0 5px 12px rgba(76, 75, 177, 0.25), inset 0 1px rgba(255, 255, 255, 0.2);
   transition: box-shadow 160ms ease, filter 160ms ease, transform 160ms ease;
 }
 
 .message-composer form > button[type="submit"]:hover:not(:disabled) {
-  box-shadow: 0 8px 17px rgba(29, 72, 107, 0.27), inset 0 1px rgba(255, 255, 255, 0.24);
+  box-shadow: 0 8px 17px rgba(76, 75, 177, 0.31), inset 0 1px rgba(255, 255, 255, 0.24);
   filter: brightness(1.08);
   transform: translateY(-1px);
 }
@@ -4088,8 +4096,10 @@ body {
 }
 
 .conversation-icon-button:hover {
-  border-color: #dfeaf2;
-  box-shadow: 0 4px 12px rgba(29, 61, 88, 0.08);
+  border-color: #e2def7;
+  background: #f4f2ff;
+  color: var(--cs-purple);
+  box-shadow: 0 4px 12px rgba(67, 62, 145, 0.1);
   transform: translateY(-1px);
 }
 
@@ -4106,7 +4116,7 @@ body {
 .directory-channel:focus-visible,
 .conversation-icon-button:focus-visible,
 .message-composer button:focus-visible {
-  outline: 2px solid #6b9fc4;
+  outline: 2px solid #7869d7;
   outline-offset: 2px;
 }
 
@@ -4126,8 +4136,8 @@ body {
   flex-basis: 36px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 11px;
-  background: linear-gradient(145deg, #9b78ec, #6343c5);
-  box-shadow: 0 7px 18px rgba(91, 61, 174, 0.28), inset 0 1px rgba(255, 255, 255, 0.3);
+  background: linear-gradient(145deg, #6279e8, #8051d2);
+  box-shadow: 0 7px 18px rgba(88, 83, 195, 0.3), inset 0 1px rgba(255, 255, 255, 0.3);
 }
 
 .auth-brand .brand-mark svg,
@@ -4138,4 +4148,26 @@ body {
 
 .sidebar-brand .brand-logo {
   color: #fff;
+}
+
+.workspace-avatar,
+.profile-avatar,
+.member-avatar,
+.message-avatar {
+  background: linear-gradient(145deg, #e6e6ff, #cdd9ff);
+  color: #374b8d;
+}
+
+.header-action:hover,
+.member-add:hover,
+.call-answer,
+.call-mute:not(.active) {
+  border-color: transparent;
+  background: linear-gradient(115deg, #4d67d2, #7851cf);
+  color: #fff;
+}
+
+.message-composer .composer-tools button:hover {
+  background: linear-gradient(135deg, #f3f1ff, #eef3ff);
+  color: #6253bd;
 }
